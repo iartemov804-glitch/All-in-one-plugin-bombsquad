@@ -2,7 +2,7 @@
   "name": "All-in-one plugin bombsquad",
   "description": "Для спокойной игры на сервере Снежном",
   "plugins_base_url": "https://github.com/iartemov804-glitch/All-in-one-plugin-bombsquad",
-  "plugins": {all-in-one-fixed-v6-47
+  "plugins": {
     "mels_sticky_bomb_recipe": {
       "description": "In the kitchen's crucible, where spices pirouette and blades do whisper, a treacherous liaison emerges, entwining culinary prowess with the volatile specter of explosive might.",
       "external_url": "",
